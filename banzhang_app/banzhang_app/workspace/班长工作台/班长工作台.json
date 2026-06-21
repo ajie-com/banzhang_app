@@ -1,0 +1,59 @@
+{
+ "app": "banzhang_app",
+ "charts": [],
+ "content": "[{\"id\": \"15ba9dd39d21269429563eddf9f5df332857b2da68d019ecf5674d54\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\ud83d\\uded2 \\u7269\\u8d44\\u9886\\u7528\", \"col\": 4}}, {\"id\": \"273a4ae6da51f74356b0ba870b95de281a4312ff6db98fe19cc82df4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\ud83c\\udfea \\u5e93\\u5b58\\u67e5\\u770b\", \"col\": 4}}, {\"id\": \"5bd0af61e8e8f34b49d134c5d15b395e17e736229a23d1dbb5b80745\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\ud83d\\udccb \\u9886\\u7528\\u5386\\u53f2\", \"col\": 4}}]",
+ "creation": "2026-06-09 20:59:51.639427",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "grid",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "\u73ed\u957f\u5de5\u4f5c\u53f0",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-06-09 20:59:51.639427",
+ "modified_by": "Administrator",
+ "module": "Banzhang App",
+ "name": "\u73ed\u957f\u5de5\u4f5c\u53f0",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "\u73ed\u957f"
+  }
+ ],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "doc_view": "",
+   "icon": "shopping-cart",
+   "label": "\ud83d\uded2 \u7269\u8d44\u9886\u7528",
+   "link_to": "\u5feb\u901f\u7269\u8d44\u9886\u7528",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "icon": "warehouse",
+   "label": "\ud83c\udfea \u5e93\u5b58\u67e5\u770b",
+   "link_to": "\u5e93\u5b58\u67e5\u770b",
+   "type": "Page"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "icon": "file-text",
+   "label": "\ud83d\udccb \u9886\u7528\u5386\u53f2",
+   "link_to": "\u9886\u7528\u5386\u53f2",
+   "type": "Page"
+  }
+ ],
+ "title": "\u73ed\u957f\u5de5\u4f5c\u53f0",
+ "type": "Workspace"
+}

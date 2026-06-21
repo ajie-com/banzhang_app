@@ -1,0 +1,39 @@
+{
+ "app": "banzhang_app",
+ "charts": [],
+ "content": "[{\"id\": \"approval_shortcut_01\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"\\ud83d\\udccb \\u7269\\u8d44\\u9886\\u7528\\u5ba1\\u6279\", \"col\": 12}}]",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "check-circle",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "物资领用审批工作台",
+ "link_type": "DocType",
+ "links": [],
+ "module": "Banzhang App",
+ "name": "物资领用审批工作台",
+ "number_cards": [],
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "云梅-仓库"
+  }
+ ],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "icon": "check-circle",
+   "label": "📋 物资领用审批",
+   "link_to": "物资领用审批",
+   "type": "Page"
+  }
+ ],
+ "title": "物资领用审批工作台",
+ "type": "Workspace"
+}

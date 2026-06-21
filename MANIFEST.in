@@ -1,0 +1,6 @@
+include MANIFEST.in
+include requirements.txt
+include *.md
+recursive-include banzhang_app *.py
+recursive-include banzhang_app/templates *
+recursive-include banzhang_app/public *

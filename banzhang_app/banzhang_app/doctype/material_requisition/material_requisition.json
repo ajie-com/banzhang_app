@@ -1,0 +1,156 @@
+{
+  "name": "Material Requisition",
+  "creation": "2024-01-01 00:00:00.000000",
+  "modified": "2024-01-01 00:00:00.000000",
+  "modified_by": "Administrator",
+  "owner": "Administrator",
+  "docstatus": 0,
+  "idx": 0,
+  "doctype": "DocType",
+  "autoname": "format:BZ-REQ-{YYYY}-{#####}",
+  "engine": "InnoDB",
+  "field_order": [
+    "item_details_section",
+    "item_code",
+    "item_name",
+    "qty",
+    "uom",
+    "purpose",
+    "section_break_2",
+    "requested_by",
+    "request_date",
+    "status",
+    "remarks"
+  ],
+  "fields": [
+    {
+      "fieldname": "item_details_section",
+      "fieldtype": "Section Break",
+      "label": "物品信息"
+    },
+    {
+      "fieldname": "item_code",
+      "fieldtype": "Link",
+      "label": "物品编码",
+      "options": "Item",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "item_name",
+      "fieldtype": "Data",
+      "label": "物品名称",
+      "fetch_from": "item_code.item_name",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "qty",
+      "fieldtype": "Float",
+      "label": "数量",
+      "reqd": 1,
+      "default": "1",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "uom",
+      "fieldtype": "Link",
+      "label": "单位",
+      "options": "UOM",
+      "fetch_from": "item_code.stock_uom",
+      "read_only": 1
+    },
+    {
+      "fieldname": "purpose",
+      "fieldtype": "Data",
+      "label": "用途",
+      "reqd": 1,
+      "placeholder": "请填写用途"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break",
+      "label": "申请信息"
+    },
+    {
+      "fieldname": "requested_by",
+      "fieldtype": "Link",
+      "label": "申请人",
+      "options": "User",
+      "default": "__user",
+      "reqd": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "request_date",
+      "fieldtype": "Date",
+      "label": "申请日期",
+      "default": "Today",
+      "reqd": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "状态",
+      "options": "草稿\n待审批\n已批准\n已拒绝\n已领用",
+      "default": "草稿",
+      "read_only": 1,
+      "in_list_view": 1,
+      "in_standard_filter": 1
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Text",
+      "label": "备注"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "班长",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "import": 0,
+      "share": 0,
+      "print": 1,
+      "email": 0
+    },
+    {
+      "role": "云梅-仓库",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "import": 0,
+      "share": 0,
+      "print": 0,
+      "email": 0
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "module": "Banzhang App"
+}

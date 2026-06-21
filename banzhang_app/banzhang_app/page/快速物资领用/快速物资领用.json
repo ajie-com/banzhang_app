@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2026-06-05 14:28:33.955881",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-06-06 13:45:10.203719",
+ "modified_by": "Administrator",
+ "module": "Banzhang App",
+ "name": "\u5feb\u901f\u7269\u8d44\u9886\u7528",
+ "owner": "Administrator",
+ "page_name": "\u5feb\u901f\u7269\u8d44\u9886\u7528",
+ "roles": [
+  {
+   "role": "\u73ed\u957f"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "\u5feb\u901f\u7269\u8d44\u9886\u7528"
+}

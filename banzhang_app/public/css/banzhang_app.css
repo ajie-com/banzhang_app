@@ -1,0 +1,48 @@
+.banzhang-mode .layout-side-section .standard-sidebar-section {
+    display: none !important;
+}
+.banzhang-mode .layout-side-section .standard-sidebar-section:has(a[href*="班长工作台"]) {
+    display: block !important;
+}
+.banzhang-mode #navbar-search,
+.banzhang-mode .navbar .nav-item:not(:has(.avatar)) {
+    display: none !important;
+}
+.banzhang-mode .page-head { border-bottom: 3px solid #4caf50; }
+.banzhang-mode .btn-primary { background: #4caf50; border-color: #4caf50; }
+.banzhang-mode .page-head { border-bottom: 3px solid #4caf50; }
+.banzhang-mode .btn-primary { background: #4caf50; border-color: #4caf50; }
+
+.banzhang-quick-form {
+    max-width: 600px; margin: 30px auto; padding: 30px;
+    background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.banzhang-quick-form .form-group { margin-bottom: 20px; }
+.banzhang-quick-form .form-group label { font-weight: 600; font-size: 14px; margin-bottom: 6px; display: block; }
+.banzhang-quick-form .form-control { height: 44px; font-size: 15px; border-radius: 6px; }
+.banzhang-quick-form textarea.form-control { height: auto; }
+
+.suggestions-dropdown {
+    border: 1px solid #d1d8dd; border-top: none; max-height: 200px; overflow-y: auto;
+    background: #fff; position: absolute; z-index: 100; width: 100%; display: none; border-radius: 0 0 6px 6px;
+}
+.suggestion-item { padding: 10px 14px; cursor: pointer; border-bottom: 1px solid #f0f0f0; }
+.suggestion-item:hover { background: #f5f7fa; }
+
+.banzhang-stock-container, .banzhang-history-container {
+    padding: 20px; background: #fff; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+.banzhang-search-box, .banzhang-filter-box { margin-bottom: 20px; max-width: 320px; }
+.banzhang-stock-table table, .banzhang-history-container table { font-size: 14px; }
+.banzhang-stock-table th, .banzhang-history-container th { background: #f8f9fa; font-weight: 600; white-space: nowrap; }
+
+.indicator { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+.indicator.gray  { background: #f0f0f0; color: #555; }
+.indicator.orange { background: #fff3e0; color: #e65100; }
+.indicator.blue { background: #e3f2fd; color: #1565c0; }
+.indicator.red  { background: #ffebee; color: #c62828; }
+.indicator.green { background: #e8f5e9; color: #2e7d32; }
+
+[data-doctype="Material Requisition"] .form-layout .section-head {
+    background: #e8f5e9; color: #2e7d32; padding: 12px 16px; border-radius: 6px; font-size: 15px;
+}

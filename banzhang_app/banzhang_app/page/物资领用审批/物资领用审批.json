@@ -1,0 +1,17 @@
+{
+ "name": "物资领用审批",
+ "creation": "2024-01-01 00:00:00.000000",
+ "modified": "2024-01-01 00:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "docstatus": 0,
+ "idx": 0,
+ "doctype": "Page",
+ "icon": "check-circle",
+ "module": "Banzhang App",
+ "restrict_to_domain": "",
+ "restrict_to_role": "云梅-备品",
+ "standard": "Yes",
+ "system_page": 0,
+ "title": "物资领用审批"
+}
